@@ -1,9 +1,9 @@
 Welcome to the Foodies wiki! Where foodies can chat about dishes! 
 
-This site will have the following functionality:
+### This site will have the following functionality:
 
 1. View all posts on the home page. 
-2. Create, update, and delete a post. 
+2. Users will be able to create, update, and delete a post. 
 * A post will contain: an image, a boolean toggle for whether the meal is home-cooked or from a restaurant, and a description. 
 3. Users will be able to create, update, and delete comments on posts. 
 4. Users will have a profile page with all of their posts visible. 
@@ -15,7 +15,9 @@ This site will have the following functionality:
 * A user will have a screen with all friends where they can click into a friend's homepage and view all of the friend's posts. 
 
 
-
+### Wireframes:
+Homepage:
+<img width="815" alt="Screenshot 2024-05-27 at 11 28 43 AM" src="https://github.com/BaileyARobinson/Foodies/assets/148178858/d0d5f85b-3047-4c85-ba61-c6278a78eb75">
 
 
 
