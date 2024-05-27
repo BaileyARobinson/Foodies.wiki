@@ -20,4 +20,8 @@ Homepage:
 <img width="815" alt="Screenshot 2024-05-27 at 11 28 43 AM" src="https://github.com/BaileyARobinson/Foodies/assets/148178858/d0d5f85b-3047-4c85-ba61-c6278a78eb75">
 
 
+### Database Structure:
+![Screenshot 2024-05-27 at 12 11 29 PM](https://github.com/BaileyARobinson/Foodies/assets/148178858/d84709c7-c439-42cd-abc1-0f63609c4ae8)
+
+
 
