@@ -1,8 +1,8 @@
 # Users
 ## SignUp
 * As a user, I'd like the ability to sign up for Foodies. 
-** I would like to enter my username, email, and password to a sign-up form. 
-** Upon successful completion of signup, I would like to be renavigated to the home screen. 
+> * I would like to enter my username, email, and password to a sign-up form. 
+> * Upon successful completion of signup, I would like to be renavigated to the home screen. 
 
 ## Login 
 * As a user, I'd like the ability to login. 
