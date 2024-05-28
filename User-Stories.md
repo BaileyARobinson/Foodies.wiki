@@ -6,21 +6,21 @@
 
 ## Login 
 * As a user, I'd like the ability to login. 
-** To login, I will enter my username and password into a login modal. 
-** Logging in allows me to create dishes and comment on other people's dishes.
+> * To login, I will enter my username and password into a login modal. 
+> * Logging in allows me to create dishes and comment on other people's dishes.
 
 ## View All Dishes
 * As a user (logged in or not), I'd like to view all dishes.
-** I'd like to view the number of comments & likes.   
+> * I'd like to view the number of comments & likes.   
 
 ## Create A Dish
 * As a logged-in user, I'd like to create a dish with a name, a description, home-cooked or not, and add an image of the dish. 
-** I'd like to add tags to the dish so people can easily find it in search. 
+> * I'd like to add tags to the dish so people can easily find it in search. 
 
 ## View and Comment on a Dish
 * As a logged-in user, I'd like to view a dish, see how many comments, and likes it has, as well as view all the comments made on the dish.
-** I'd like to be able to comment on that dish, update my comment, and delete my comment.  
-** I'd like the ability to like a dish.
+> * I'd like to be able to comment on that dish, update my comment, and delete my comment.  
+> * I'd like the ability to like a dish.
 
 ## Search 
 * As a user, I'd like to be able to search dishes by keyword or filter by tag.  
