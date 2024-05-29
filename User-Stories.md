@@ -1,4 +1,3 @@
-# Users
 ## SignUp
 * As a user, I'd like the ability to sign up for Foodies in the signup modal on the `/` page. 
 > * I would like to enter my username, email, and password to a sign-up form. 
