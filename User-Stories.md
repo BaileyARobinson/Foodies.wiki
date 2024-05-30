@@ -12,8 +12,9 @@
 * As a user (logged in or not), I'd like to view all dishes at the `/` page.
 > * I'd like to view the number of comments & likes.   
 
-## Create A Dish
-* As a logged-in user, I'd like to create a dish with a name, description, home-cooked or restaurant, and add an image of the dish on the `/dishes/new` page. 
+## Dishes
+* As a logged-in user, I'd like to create a dish with a name, description, home-cooked or restaurant, and add an image of the dish by clicking on the add dish in teh navigation and then navigating to the the `/dishes/new` page. 
+> * From the `dishes/:id` page, I'd like to be able to update a dish. 
 > * I'd like to add tags to the dish so people can easily find it in search on creation (`/dishes/new` and editing (`/dishes/:dishId/update`) of dishes. 
 
 ## Comment on a Dish
